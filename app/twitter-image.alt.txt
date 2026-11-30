@@ -1,0 +1,1 @@
+Tulips — Flowers that feel like home. A full-stack flower shop demo built with Next.js, Stripe and Firebase.

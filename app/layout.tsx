@@ -20,8 +20,23 @@ const figtree = Figtree({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(CONTENT.rootLayout.siteUrl),
   title: CONTENT.rootLayout.title,
   description: CONTENT.rootLayout.description,
+  // og:image / twitter:image come from app/opengraph-image.jpg and app/twitter-image.jpg
+  openGraph: {
+    type: "website",
+    siteName: CONTENT.wordmark,
+    locale: "en_AU",
+    url: "/",
+    title: CONTENT.rootLayout.title,
+    description: CONTENT.rootLayout.socialDescription,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: CONTENT.rootLayout.title,
+    description: CONTENT.rootLayout.socialDescription,
+  },
 };
 
 const THEME_BOOTSTRAP_SCRIPT = `(function () {
