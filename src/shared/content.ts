@@ -46,5 +46,8 @@ export const CONTENT = {
   rootLayout: {
     title: "Tulips — flowers & bouquets",
     description: "A portfolio demo of a flower and bouquet shop.",
+    siteUrl: "https://tulips-full-stack.vercel.app",
+    socialDescription:
+      "Hand-tied bouquets, potted greenery and gifts. A full-stack flower shop demo with real Stripe checkout.",
   },
 } as const;
